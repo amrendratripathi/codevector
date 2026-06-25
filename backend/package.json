@@ -1,0 +1,16 @@
+{
+  "name": "product-browser-api",
+  "version": "1.0.0",
+  "description": "Product browsing API with snapshot-consistent keyset pagination",
+  "main": "server.js",
+  "scripts": {
+    "seed": "node seed.js",
+    "start": "node server.js",
+    "test": "node test_consistency.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.1.0",
+    "pg": "^8.22.0"
+  }
+}
